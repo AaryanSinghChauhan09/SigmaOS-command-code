@@ -8,16 +8,16 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-command-code
 - **Description:** SigmaOS Command Code — terminal AI coding assistant & runner
-- **Implementation:** Rust crate — 2 source file(s), ~266 LOC
+- **Implementation:** Rust crate — 2 source file(s), ~387 LOC
 - **Language:** rust · **Maturity:** unknown
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** docs: add AI-AGENT-STATUS.md (generated working/connection status + agent rules) (7 minutes ago)
+- **Last commit:** Add command-code integration probe (binary/pkg-config/desktop detection) (3 hours ago)
 - **Working tree:** clean
 
 ## Connection status
 
 - **Origin:** https://github.com/AaryanSinghChauhan09/SigmaOS-command-code.git
-- **Unpushed commits:** 4
+- **Unpushed commits:** 0
 - **Registry:** declared in COMPONENTS.toml
 - **Interconnect:** `tools-sigmaos.sh` present
 - **Provides:** —
