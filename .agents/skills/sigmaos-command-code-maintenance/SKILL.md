@@ -1,6 +1,6 @@
 ---
 name: sigmaos-command-code-maintenance
-description: Maintain SigmaOS-command-code (system): SigmaOS Command Code — terminal AI coding assistant & runner
+description: "Maintain SigmaOS-command-code (system): SigmaOS Command Code — terminal AI coding assistant & runner"
 ---
 
 # SigmaOS-command-code Maintenance & Parity Skill
