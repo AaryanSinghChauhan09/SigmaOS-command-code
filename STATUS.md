@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** SigmaOS Command Code — terminal AI coding assistant & runner
+- **Description:** Command Code — terminal AI coding assistant & runner
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-command-code` · Version `0.1.0` · Kind `app_integration` · Category `tools`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

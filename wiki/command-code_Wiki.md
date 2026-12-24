@@ -1,6 +1,6 @@
 # SigmaOS-command-code Component Wiki
 
-SigmaOS Command Code — terminal AI coding assistant & runner
+Command Code — terminal AI coding assistant & runner
 
 ## Overview
 

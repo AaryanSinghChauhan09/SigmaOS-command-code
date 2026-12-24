@@ -1,10 +1,10 @@
 # SigmaOS-command-code
 
-SigmaOS Command Code — terminal AI coding assistant & runner
+Command Code — terminal AI coding assistant & runner
 
 ## Overview
 
-`SigmaOS-command-code` — SigmaOS Command Code — terminal AI coding assistant & runner. It follows the fleet-wide
+`SigmaOS-command-code` — Command Code — terminal AI coding assistant & runner. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, tested code, and SigmaOS identity only.
 

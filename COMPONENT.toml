@@ -2,7 +2,7 @@
 name = "SigmaOS-command-code"
 version = "0.1.0"
 category = "AI Tool"
-description = "SigmaOS Command Code — terminal AI coding assistant & runner"
+description = "Command Code — terminal AI coding assistant & runner"
 language = "rust"
 license = "GPL-3.0-or-later"
 

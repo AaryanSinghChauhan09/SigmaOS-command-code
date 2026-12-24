@@ -13,7 +13,7 @@ Use this skill whenever modifying `SigmaOS-command-code` code, tests, manifests,
 |-------|-------|
 | **Name** | `SigmaOS-command-code` |
 | **Kebab** | `command-code` |
-| **Description** | SigmaOS Command Code — terminal AI coding assistant & runner |
+| **Description** | Command Code — terminal AI coding assistant & runner |
 | **Version** | 0.1.0 |
 | **Kind** | component |
 | **Category** | tools |

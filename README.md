@@ -1,6 +1,6 @@
 # SigmaOS-command-code
 
-- **Description:** SigmaOS Command Code — terminal AI coding assistant & runner
+- **Description:** Command Code — terminal AI coding assistant & runner
 - **Language:** Rust · **Maturity:** Consolidated
 - **Implementation:** Rust crate — 2 source file(s), ~387 non-empty LOC
 - **Tests:** inline/unit tests detected

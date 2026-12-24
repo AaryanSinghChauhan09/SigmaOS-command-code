@@ -7,7 +7,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-command-code
-- **Description:** SigmaOS Command Code — terminal AI coding assistant & runner
+- **Description:** Command Code — terminal AI coding assistant & runner
 - **Implementation:** Rust — 2 source file(s), ~387 LOC + 1 shell script(s), ~79 LOC
 - **Language:** rust · **Maturity:** Consolidated
 - **Tests:** no `tests/` dir · **CI workflows:** 1
